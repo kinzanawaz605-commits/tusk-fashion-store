@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Montserrat", "Inter", sans-serif;
+  
+  --color-ivory: #FDFDFD;
+  --color-cream: #FAF6F0;
+  --color-gold-muted: #C5A880;
+  --color-gold-dark: #B0926A;
+  --color-charcoal: #1C1C1C;
+}
+
+/* Custom premium styles to mimic high-end modest fashion luxury layout */
+body {
+  background-color: #FDFDFD;
+  color: #1C1C1C;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Subtle fade in transition classes */
+.fade-in {
+  animation: fadeIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Custom elegant scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #FDFDFD;
+}
+::-webkit-scrollbar-thumb {
+  background: #C5A880;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B0926A;
+}
+
